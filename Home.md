@@ -1,4 +1,4 @@
-
+&nbsp;
 # The UCLA Thesis Style for LaTeX
 
 LaTeX is a text formatting program of choice for a number of people.
