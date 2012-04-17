@@ -20,4 +20,4 @@ The current version has been used to file dissertations in 2012 and should be fo
 
 For problems with the style file: Add to this wiki or open an issue in the tracker.
 
-For general help about LaTeX or writing your dissertation, we must request that you talk to local LaTeX or research experts in your department.
+For general help about LaTeX or writing your dissertation, we must request that you talk to local LaTeX or research experts in your department. [tex.stackexchange.com](http://tex.stackexchange.com) is also a fantastic resource.
