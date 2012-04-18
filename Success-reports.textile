@@ -15,7 +15,6 @@ This is a table of all the people who have reported successfully filing a thesis
 | Sylvia Lin | MS | EE | 1999 |
 | Kirill Shtengel | PhD | physics | 1999 |
 | Yoichiro Miyamoto | MS? | EE | 1999? |
-
 | Andrew Knightly | | Math | 2000 |
 | S.J. Lee | PhD | CS | 2000 |
 | Doreen DeLeon | PhD | Math | 2000 |
