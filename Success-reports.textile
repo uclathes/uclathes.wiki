@@ -1,3 +1,5 @@
+This is a table of all the people who have reported successfully filing a thesis or dissertation based on the @uclathes@ style. To add your name to the list, just click "Edit Page" and then add your name at the bottom. Just follow the formatting of the previous entry.
+
 |_.Name |_.Degree(s) |_.Department |_.Year(s) |
 | John Heidemann | MS and PhD | CS | 1991 and 1995 |
 | Ashvin Goel | MS | CS | 1996 |
@@ -13,8 +15,8 @@
 | Sylvia Lin | MS | EE | 1999 |
 | Kirill Shtengel | PhD | physics | 1999 |
 | Yoichiro Miyamoto | MS? | EE | 1999? |
-| Jonathan Fredrick | MS | EE | 2000 |
-| Andrew Knightly | Math | 2000 |  |
+
+| Andrew Knightly | | Math | 2000 |
 | S.J. Lee | PhD | CS | 2000 |
 | Doreen DeLeon | PhD | Math | 2000 |
 | Chris Mitchell | PhD | physics | 2001 |
@@ -29,7 +31,7 @@
 | Matthew Fong | MS | EE | 2002 |
 | Scott Seongwook Lee | PhD | CS | 2002 |
 | David Gabriel, Nirupama Bulusu | PhD | CS | 2002 |
-| Jonathan Fredrick | MS | EE; and PhD | EE, 2002 |
+| Jonathan Fredrick | MS and PhD | EE | 2000 and 2002 |
 | Vijay Raghunathan | MS | EE | 2002 |
 | Gregory Johnson | PhD | Nuclear Engineering | 2002 |
 | Robert Bell | PhD | Geography | 2003 |
@@ -77,4 +79,4 @@
 | Andrew Parker | PhD | CS | 2011 |
 | Michael Nowotny | PhD | Finance | 2011 |
 | Jordan Tucker | PhD | Physics | 2011 |
-| and John Colby | MD/PhD | Neuro and Biomedical Eng | 2012 |
+| John Colby | PhD | Biomedical Eng | 2012 |
