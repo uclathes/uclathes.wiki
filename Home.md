@@ -22,6 +22,6 @@ Many people have gotten degrees with different versions of this package. **Uclat
 
 # Problems?
 
-For problems with the style file: Add to this wiki or open an issue in the tracker.
+For problems with the style file: Add to this wiki or [open an issue in the tracker](https://github.com/uclathes/uclathes/issues?state=open).
 
 For general help about LaTeX or writing your dissertation, we must request that you talk to local LaTeX or research experts in your department. [tex.stackexchange.com](http://tex.stackexchange.com) is also a fantastic resource.
