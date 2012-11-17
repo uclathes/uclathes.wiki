@@ -79,3 +79,4 @@ This is a table of all the people who have reported successfully filing a thesis
 | Michael Nowotny | PhD | Finance | 2011 |
 | Jordan Tucker | PhD | Physics | 2011 |
 | John Colby | PhD | Biomedical Eng | 2012 |
+| Josh Chang | PhD | Biomathematics (1.5 spaced) |2012 |
