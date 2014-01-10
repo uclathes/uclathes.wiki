@@ -71,7 +71,7 @@ This is a table of all the people who have reported successfully filing a thesis
 | Rodney Chandler | MS | EE | 2008 |
 | Alessandro Warth | PhD | CS | 2009 |
 | Thomas Schmid | PhD | EE | 2009 |
-| Eren Eraslan | MS | EE | 2010 |
+| Eren Eraslan | MS and PhD | EE | 2010 and 2013 |
 | Roy Shea | PhD | CS | 2010 |
 | Ian Craig | PhD | Chemistry | 2010 |
 | Elaine Wah | MS | CS | 2010 |
