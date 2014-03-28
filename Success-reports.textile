@@ -9,7 +9,7 @@ This is a table of all the people who have reported successfully filing a thesis
 | Ted Kim | MS and PhD | CS | 1995 and 1998? |
 | Patrick Madden | PhD | CS |  |
 | Marcio G. Siqueira | PhD | EE |  |
-| Steve Vincena | PhD | physics |  |
+| Steve Vincena | PhD | physics | 1999 |
 | Joseph N.Q. Pham | PhD | EE |  |
 | David Kan | PhD | math | 1999 |
 | Sylvia Lin | MS | EE | 1999 |
