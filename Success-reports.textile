@@ -81,3 +81,4 @@ This is a table of all the people who have reported successfully filing a thesis
 | John Colby | PhD | Biomedical Eng | 2012 |
 | Josh Chang | PhD | Biomathematics (1.5 spaced) |2012 |
 | Sameed Hameed | MS | EE | 2013 |
+| Andraz Kavalar | PhD | Economics | 2014 |
