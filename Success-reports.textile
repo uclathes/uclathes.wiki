@@ -86,3 +86,4 @@ This is a table of all the people who have reported successfully filing a thesis
 | Peicheng Yu | PhD | EE | 2016 |
 | J.G. Gathright | PhD | Biomedical Engineering | 2016 |
 | Nick Burkhart | MA and PhD | Geography | 2012 and 2016 |
+| Sean Lake | PhD | Physics | 2017 |
