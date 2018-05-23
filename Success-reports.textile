@@ -90,3 +90,4 @@ This is a table of all the people who have reported successfully filing a thesis
 | Ryan Rosario | PhD | Statistics | 2017 |
 | Matthew Walker | PhD | Geophysics and Space Physics | 2017 |
 | Skef Iterum | PhD | Philosophy | 2017 |
+|Shekhar Mittal|PhD|Management|2018|
