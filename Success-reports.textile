@@ -94,3 +94,4 @@ This is a table of all the people who have reported successfully filing a thesis
 | Chris Meade | MAS | Statistics | 2019 |
 | Minna Ho | MS | Civil Engineering | 2019 |
 | Abhimat K. Gautam | PhD | Astronomy and Astrophysics | 2020 |
+| Justin R. Williams | PhD | Biostatistics | 2020 |
