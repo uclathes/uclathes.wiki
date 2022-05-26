@@ -97,3 +97,4 @@ This is a table of all the people who have reported successfully filing a thesis
 | Justin R. Williams | PhD | Biostatistics | 2020 |
 | Samer Hanna | PhD | ECE | 2021 |
 | Alimzhan Sultangazin | PhD | ECE | 2022 |
+| Christopher 'Khris' Griffis | PhD | MC&IP | 2022 |
