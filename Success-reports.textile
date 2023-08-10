@@ -99,3 +99,4 @@ This is a table of all the people who have reported successfully filing a thesis
 | Alimzhan Sultangazin | PhD | ECE | 2022 |
 | Christopher 'Khris' Griffis | PhD | MC&IP | 2022 |
 | Luyao Yuan | PhD | Computer Science | 2022 |
+| Alexander Kwako | PhD | Education | 2023 |
